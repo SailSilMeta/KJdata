@@ -1,6 +1,14 @@
 {
   "courses": [
     {
+      "name": "高等数学II（理）",
+      "weekday": 1,
+      "startTime": "09:00",
+      "endTime": "10:20",
+      "classroom": "H4-307(江)",
+      "teacher": "何启茹"
+    },
+    {
       "name": "大学英语III（听说进阶）",
       "weekday": 1,
       "startTime": "10:40",
@@ -113,6 +121,6 @@
       "teacher": "陈伟聪"
     }
   ],
-  "updatedAt": "2026-12-20 22:05:31",
+  "updatedAt": "2026-12-21 03:04:22",
   "source": "zf_api"
 }
