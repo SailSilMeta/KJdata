@@ -57,14 +57,6 @@
       "teacher": "张爱生"
     },
     {
-      "name": "大数据算法解析",
-      "weekday": 3,
-      "startTime": "14:00",
-      "endTime": "15:20",
-      "classroom": "S-307(江)",
-      "teacher": "张思鹏"
-    },
-    {
       "name": "实用软件工程",
       "weekday": 3,
       "startTime": "15:30",
@@ -105,14 +97,6 @@
       "teacher": "常家瑶"
     },
     {
-      "name": "中国近现代史纲要",
-      "weekday": 5,
-      "startTime": "09:00",
-      "endTime": "10:20",
-      "classroom": "H3-404(江)",
-      "teacher": "常家瑶"
-    },
-    {
       "name": "数据库系统原理",
       "weekday": 5,
       "startTime": "14:00",
@@ -121,6 +105,6 @@
       "teacher": "陈伟聪"
     }
   ],
-  "updatedAt": "2026-12-22 05:27:29",
+  "updatedAt": "2027-01-01 02:25:05",
   "source": "zf_api"
 }
