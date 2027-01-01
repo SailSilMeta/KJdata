@@ -1,14 +1,10 @@
 {
   "hosts": [
     {
-      "ip": "172.20.99.1",
-      "name": "WLAN"
-    },
-    {
       "ip": "172.20.99.4",
       "name": "以太网"
     }
   ],
-  "updatedAt": "2026-12-11 19:19:08",
+  "updatedAt": "2027-01-02 01:09:10",
   "source": "publish_lan_ip.py"
 }
